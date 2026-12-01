@@ -36,7 +36,7 @@ const PROJECTS = [
     skills: ["javascript", "react", "css", "git", "github", "vercel"] },
   { name: "Rock Paper Scissors", emoji: "✊", c1: "#8ecae6", c2: "#b69cff",
     desc: "Play against the computer with animated hands, score tracking and match modes.",
-    url: "", /* <-- add your Vercel link here once deployed */
+    url: "https://rock-paper-scissor-mu-bay.vercel.app/",
     skills: ["html", "css", "javascript", "git", "github", "uiux"] }
 ];
 
